@@ -1,0 +1,31 @@
+# Компилированные бинарники
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+*.apk
+*.aab
+*.ipa
+*.lib
+*.exp
+*.idb
+*.pdb
+*.dSYM/
+*.pch
+
+# Временные файлы
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+bin/
+obj/
